@@ -8,11 +8,19 @@ The Eclipse IDE depends on having a Java Runtime Environment installed. You can 
 
 After everything is installed, you can import your repository into Eclipse. If you signed up for the competition before May 18, you should have gotten an email from GitHub about your repository. Find your repository on the GitHub website, and click the **Clone or download** dropdown that appears. Copy the URL that appears in the text box.
 
+![GitHub repository view](http://www.bitbrawl.org/images/tutorial/github.png)
+
 With Eclipse open, select **File > Import...**. Then, under the **Maven** dropdown, select **Check out Maven Projects from SCM** and hit the **Next** button.
+
+![Import a Maven project](http://www.bitbrawl.org/images/tutorial/import.png)
 
 In the **SCM URL** dropdown, select git. In the text box to the right, paste the git URL you copied earlier. If git does not appear as an option in the dropdown, click the **m2e Marketplace** link and install the **m2e-egit** plugin. Once git is selected and the URL is entered, hit the **Next** button.
 
+![Paste the git repository you copied earlier](http://www.bitbrawl.org/images/tutorial/maven-git.png)
+
 Then, hit the **Finish** button.
+
+![A screen with no options that need to change](http://www.bitbrawl.org/images/tutorial/finish.png)
 
 At this point, the repository should be imported, and it should appear in the Package Explorer (on the left by default).
 
@@ -35,13 +43,15 @@ public Action playAction(Field field, Team team, Player player) {
 
 In the **src/test/java** source folder, find the `DebugTest` class and open it. Run it using the green **Run** button in the toolbar at the top. You should see a window with your controller spinning on a field, playing against one of the sample players.
 
+![A sample field in the middle of a game](http://www.bitbrawl.org/images/tutorial/game.png)
+
 ### `FullTest`
 
 Additionally, you may notice the `FullTest` class. When run, this class can be used to test your code as it will be tested in tournament settings. That means that it will be running in a separate JVM from the other players (and the game engine), it will be limited in time (60 seconds) and memory (32 MB), and there will be certain classes that you are restricted from using (like [File](https://docs.oracle.com/javase/8/docs/api/java/io/File.html)). It's recommended that you test your code at least once with `FullTest` before each submission, but it's a bit more involved than `DebugTest`.
 
 First, you will have to compile your code into a single jar file. To do this, right click on the project in the Project Explorer and select **Run As > Maven install**.
 
-Now, in the **target** folder, there should be a jar file. Copy that file and paste it into the **testing/players** directory. Now, in the **src/test/resources** folder, there should be a **config.json** file. You will need to add your controller to the list. For example, your **config.json** file might look something like this:
+Now, in the **target** folder, there should be a jar file. Copy that file and paste it into the **testing/players** directory. In the **src/test/resources** folder, there should be a **config.json** file. You will need to add your controller to the list. For example, your **config.json** file might look something like this:
 ```json
 {
 	"numMatches": 1,
