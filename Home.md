@@ -1,1 +1,3 @@
-Welcome to the wiki for BitBrawl 2018: FoodFight!
+Welcome to the wiki for BitBrawl 2018: FoodFight! Check out the links to the right to see some of the documentation for this competition.
+
+This wiki is admittedly sparse, and we are working to add to it. If you have questions about something that should be on this wiki, send an email to info@bitbrawl.org and we will try to put more information about your question here. Also, feel free to contribute to the wiki if you want to help out others.
