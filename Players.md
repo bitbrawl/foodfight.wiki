@@ -6,7 +6,7 @@ Players have several important properties that can change between turns.
 * Height - the height of the top of the player's head, relative to the ground plane of the field
 * Heading - the direction that a player is facing
 * Inventory - what the player is holding
-* Energy - How much energy he player has
+* Energy - How much energy the player has
 
 ### Collisions
 For the purpose of collisions, players can be thought of as cylinders on the field. The bottom plane is at a height of zero, corresponding with the ground plane of the field. The top plane is at the player's height, which is the top of the player's head. The radius of the cylinder (for all players) is `50.0`. The central axis of the cylinder is the player's "location," relative to the bottom-left corner of the field when viewed from above.
@@ -42,3 +42,12 @@ Throws a food piece from the left slot of the player's inventory. The food piece
 
 ### Throw from Right Hand
 Like throwing from the left hand, but draws from the right hand and throws in the direction of the player's right hand.
+
+### Eat from Left Hand
+Removes a food piece from the left slot of the player's inventory. The energy value of the food is added to the player's energy. This action is only valid if the player's left inventory slot is non-empty.
+
+### Eat from Right Hand
+Like eating from the left hand, but draws from the right hand instead.
+
+# Energy
+A player's energy level determines how quickly they can move on the field. Energy is measured on a scale from 0 to 100, and all players start at 100 energy. A player loses energy every time they are hit by a piece of food (equal to the damage value of the food piece). Players also lose less energy (2 &plusmn; 1) each time they collide with another player, and they lose a much smaller amount (0.02) each turn that they perform an "active" action (anything other than ducking or eating). The only way for players to regain energy is by eating food.
