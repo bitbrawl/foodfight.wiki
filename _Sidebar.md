@@ -1,5 +1,6 @@
 * [Home](https://github.com/bitbrawl/foodfight/wiki/Home)
 * [Getting Started](https://github.com/bitbrawl/foodfight/wiki/Getting-Started)
+* [Tournament Structure](https://github.com/bitbrawl/foodfight/wiki/Tournament-Structure)
 * [The Game](https://github.com/bitbrawl/foodfight/wiki/The-Game)
 * [Players](https://github.com/bitbrawl/foodfight/wiki/Players)
 * [Controller Limitations](https://github.com/bitbrawl/foodfight/wiki/Controller-Limitations)
