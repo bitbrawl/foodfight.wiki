@@ -3,4 +3,5 @@
 * [Tournament Structure](https://github.com/bitbrawl/foodfight/wiki/Tournament-Structure)
 * [The Game](https://github.com/bitbrawl/foodfight/wiki/The-Game)
 * [Players](https://github.com/bitbrawl/foodfight/wiki/Players)
+* [Sample Players](https://github.com/bitbrawl/foodfight/wiki/Sample-Players)
 * [Controller Limitations](https://github.com/bitbrawl/foodfight/wiki/Controller-Limitations)
