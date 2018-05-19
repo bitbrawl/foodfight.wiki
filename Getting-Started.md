@@ -6,7 +6,7 @@ The Eclipse IDE depends on having a Java Runtime Environment installed. You can 
 
 # Importing the project into Eclipse
 
-After everything is installed, you can import your repository into Eclipse. If you signed up for the competition before May 18, you should have gotten an email from GitHub about your repository. Find your repository on the GitHub website, and click the **Clone or download** dropdown that appears. Copy the URL that appears in the text box.
+After everything is installed, you can import your repository into Eclipse. If you signed up for the competition before May 18, you should have gotten an email from GitHub about your repository. Find your repository on the GitHub website, and click the **Clone or download** dropdown that appears. Make sure that you're getting it over HTTPS, not SSH. Copy the URL that appears in the text box.
 
 ![GitHub repository view](http://www.bitbrawl.org/images/tutorial/github.png)
 
