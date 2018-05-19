@@ -2,7 +2,7 @@ This page serves as a getting started guide, helping you get your workspace set 
 
 # Download and install software
 
-The Eclipse IDE depends on having a Java Runtime Environment installed. You can download the Java Development Kit from [the Oracle website](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). After that's installed, you can get Eclipse from [the Eclipse downloads page](http://www.eclipse.org/downloads/).
+The Eclipse IDE depends on having a Java Development Kit (JDK) installed. You can download the Java Development Kit from [the Oracle website](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Make sure to get the JDK, not a Java Runtime Environment (JRE). After that's installed, you can get Eclipse from [the Eclipse downloads page](http://www.eclipse.org/downloads/).
 
 # Importing the project into Eclipse
 
