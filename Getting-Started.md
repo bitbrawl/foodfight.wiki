@@ -51,22 +51,12 @@ Additionally, you may notice the `FullTest` class. When run, this class can be u
 
 First, you will have to compile your code into a single jar file. To do this, right click on the project in the Project Explorer and select **Run As > Maven install**.
 
-Now, in the **target** folder, there should be a jar file. Copy that file and paste it into the **testing/players** directory. In the **src/test/resources** folder, there should be a **config.json** file. You will need to add your controller to the list. For example, your **config.json** file might look something like this:
+Now, in the **target** folder, there should be a jar file. Copy that file and paste it into the **testing/players** directory. In the **src/test/resources** folder, there should be a **config.json** file. You will need to add your controller to the list, and maybe remove unwanted sample players. For example, your **config.json** file might look something like this:
 ```json
 {
 	"numMatches": 1,
 	"matchType": "FREE_FOR_ALL",
 	"controllers": [
-		{
-			"name": "dummy",
-			"jar": "testing/players/sample-players-1.0.0.jar",
-			"mainClass": "org.bitbrawl.foodfight.sample.DummyController"
-		},
-		{
-			"name": "random",
-			"jar": "testing/players/sample-players-1.0.0.jar",
-			"mainClass": "org.bitbrawl.foodfight.sample.RandomController"
-		},
 		{
 			"name": "hiding",
 			"jar": "testing/players/sample-players-1.0.0.jar",
@@ -87,7 +77,11 @@ Now, in the **target** folder, there should be a jar file. Copy that file and pa
 }
 ```
 
-Data from the match (and a generated video of the match) will appear in the **testing/data** directory. Note that the video can take a while to generate.
+Note that if you there are more players in the list than there are players in the match type (for example, if you have four players in the list for a three-player free-for-all), then players will be randomly selected from the list. 
+
+Data from the match (and a generated video of the match) will appear in the **testing/data** directory. Note that the video can take a while to generate. Note that you will have to refresh the files by right-clicking on the **testing** directory and selecting **Refresh** (or alternatively, using the keyboard shortcut **F5**).
+
+To view the video, you can't just double-click the mp4 file of the match, because Eclipse will try to open it in a text editor. Instead, right-click on the file and select **Open With... > System Editor**.
 
 ## Changing your controller class
 
