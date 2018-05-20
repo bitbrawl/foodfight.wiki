@@ -89,6 +89,22 @@ You probably don't want `SampleController` as the name of the controller class, 
 
 You will also have to change the name in the two **config.json** files: the one in **src/main/resources** and the one in **src/test/resources**. Forgetting to change the config file in **src/main/resources** will make it so we try to run the wrong class in the competition.
 
+# Adding Javadocs
+
+If you hover over the name of a FoodFight class, you may notice a message saying that no Javadoc be found.
+
+![A message saying that the Javadoc couldn't be found](http://www.bitbrawl.org/images/tutorial/hover-bad.png)
+
+To solve this issue, right-click on your project and select **Build Path > Configure Build Path...**. Then, in the **Libraries** tab under the **Maven Dependencies** dropdown, find **foodfight-api-1.0.0.jar**. Under that dropdown, select **Javadoc location** and click the **Edit...** button on the right.
+
+![The Libraries tab](http://www.bitbrawl.org/images/tutorial/javadoc-edit.png)
+
+Then, enter the URL **http://www.bitbrawl.org/doc/**.
+
+![Entering the URL](http://www.bitbrawl.org/images/tutorial/javadoc-location.png)
+
+After this, you can hit **OK** and then **Apply and Close**. The Javadoc should now appear when you hover over the class name.
+
 # Submitting your code
 
 Given all of this setup, the submission should be relatively simple. All you need to do is update the `version` in the **src/main/java/config.json** file, and then commit and push your code to the git repository. You can do this within Eclipse by right-clicking on the project in the Package Explorer, and selecting **Team > Commit...**. Drag all of the desired changes from the **Unstaged Changes** area to the **Staged Changes** area, and then hit the **Commit and Push...** button.
