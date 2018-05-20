@@ -60,3 +60,7 @@ private static double distance(Vector loc1, Vector loc2) {
 ```
 
 Note that this code doesn't actually perform any action; it is meant as a starting point for targeting.
+
+In the `findClosestOpponent` method, we iterate over the teams using a [for-each loop](https://docs.oracle.com/javase/1.5.0/docs/guide/language/foreach.html). Inside that for-each loop, the `continue` statement allows us to ignore our own team in the iteration.
+
+Then, within that loop, we iterate over the players of that team. Thus, all of the players on the field that are not on our team will be iterated over.
