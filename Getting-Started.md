@@ -95,4 +95,6 @@ Given all of this setup, the submission should be relatively simple. All you nee
 
 ## Resubmitting your code
 
+You can submit your code as many times as you'd like. The idea is that you can see the performance of your code against other competitors, and then improve and adapt your strategy.
+
 If you want to resubmit your code after making changes, you will need to commit and push as before. You will most likely want to change the version number first; however, you can choose to leave it if you'd like. If you do change the version number, past versions will not affect the leaderboard, so you're essentially erasing the performance of previous versions.
