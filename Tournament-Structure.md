@@ -4,6 +4,8 @@ BitBrawl is divided into two stages: qualification matches and elimination match
 
 As soon as you submit your code (see the [Getting Started Guide](https://github.com/bitbrawl/foodfight/wiki/Getting-Started) to learn how), you code will automatically be played against other players. You can see the results of these matches on the [Matches](http://www.bitbrawl.org/matches/) page of the BitBrawl website. If you want to see only matches that you competed in, select yourself in the "Focused Player" dropdown.
 
+Note that you can resumbit your code as many times as you'd like, so you can learn from and adapt to the strategies of other competitors.
+
 ## Match Types
 
 There are three types of matches: duel, free-for-all, and team. A duel match is a 1v1 match between two players. A free-for-all match is a 1v1v1 match between three players. A team match is a 2v2 match between four players. To do well in the competition, you must succeed in all match types.
