@@ -4,5 +4,6 @@
 * [The Game](https://github.com/bitbrawl/foodfight/wiki/The-Game)
 * [Players](https://github.com/bitbrawl/foodfight/wiki/Players)
 * [Sample Players](https://github.com/bitbrawl/foodfight/wiki/Sample-Players)
+* [Logging](https://github.com/bitbrawl/foodfight/wiki/Logging)
 * [Vectors and Targeting](https://github.com/bitbrawl/foodfight/wiki/Vectors-and-Targeting)
 * [Controller Limitations](https://github.com/bitbrawl/foodfight/wiki/Controller-Limitations)
