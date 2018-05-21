@@ -24,6 +24,9 @@ Then, hit the **Finish** button.
 
 At this point, the repository should be imported, and it should appear in the Package Explorer (on the left by default).
 
+### Troubleshooting
+If something here fails, try first cloning the project with git (outside of Eclipse), and then importing the project into Eclipse using the **Existing Maven Projects** import.
+
 # Navigating your repository
 
 In your project (in the Package Explorer) there should be a **src/main/java** source folder, with an **org.bitbrawl.foodfighter** package inside. In there, there's a **SampleController.java** file. This class is the entry point of your code. The `playAction` method inside determines the action that your controller will play, given the field, the team that the controlled player is on, and the player themselves. Each turn of the game, this method will be called once (for every controller in the game).
