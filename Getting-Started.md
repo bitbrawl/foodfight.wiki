@@ -82,7 +82,7 @@ Now, in the **target** folder, there should be a jar file. Copy that file and pa
 
 Note that if you there are more players in the list than there are players in the match type (for example, if you have four players in the list for a three-player free-for-all), then players will be randomly selected from the list. 
 
-Data from the match (and a generated video of the match) will appear in the **testing/data** directory. Note that the video can take a while to generate. Note that you will have to refresh the files by right-clicking on the **testing** directory and selecting **Refresh** (or alternatively, using the keyboard shortcut **F5**).
+Data from the match (and a generated video of the match) will appear in the **testing/data** directory. Note that the video can take a while to generate. Note that you will have to refresh the files by right-clicking on the **testing** directory and selecting **Refresh**.
 
 To view the video, you can't just double-click the mp4 file of the match, because Eclipse will try to open it in a text editor. Instead, right-click on the file and select **Open With... > System Editor**.
 
@@ -91,6 +91,8 @@ To view the video, you can't just double-click the mp4 file of the match, becaus
 You probably don't want `SampleController` as the name of the controller class, and you may not want its package to be `org.bitbrawl.foodfighter`. To change it, you will need to change a few files. To change the package name, right-click on the package in the Package Explorer and select **Refactor > Rename...**, then choose the new name for the package. You can do the same thing for the class name.
 
 You will also have to change the name in the two **config.json** files: the one in **src/main/resources** and the one in **src/test/resources**. Forgetting to change the config file in **src/main/resources** will make it so we try to run the wrong class in the competition.
+
+Note that you will need to do the "Maven install" process every time you want to run `FullTest` with a new version of your code. However, if you're confident that you're not using illegal methods or too much time or memory, then you can choose not to run `FullTest`.
 
 # Adding Javadocs
 
