@@ -6,7 +6,7 @@ The Eclipse IDE depends on having a Java Development Kit (JDK) installed. You ca
 
 # Importing the project into Eclipse
 
-After everything is installed, you can import your repository into Eclipse. If you signed up for the competition before May 18, you should have gotten an email from GitHub about your repository. Find your repository on the GitHub website, and click the **Clone or download** dropdown that appears. Make sure that you're getting it over HTTPS, not SSH. Copy the URL that appears in the text box.
+After everything is installed, you can import your personal repository into Eclipse. Make sure that you're importing your personal repository, not this one. The name of this repository will be of the form **foodfighter-_username_**. If you signed up for the competition before May 18, you should have gotten an email from GitHub about your repository. If you signed up later, you should get an email within 48 hours of signing up. Find your repository on the GitHub website, and click the **Clone or download** dropdown that appears. Make sure that you're getting it over HTTPS, not SSH. Copy the URL that appears in the text box.
 
 ![GitHub repository view](http://www.bitbrawl.org/images/tutorial/github.png)
 
