@@ -7,3 +7,5 @@
 * [Logging](https://github.com/bitbrawl/foodfight/wiki/Logging)
 * [Vectors and Targeting](https://github.com/bitbrawl/foodfight/wiki/Vectors-and-Targeting)
 * [Controller Limitations](https://github.com/bitbrawl/foodfight/wiki/Controller-Limitations)
+* [Elimination Matches](https://github.com/bitbrawl/foodfight/wiki/Elimination-Matches)
+* [Prizes](https://github.com/bitbrawl/foodfight/wiki/Prizes)
