@@ -1,4 +1,4 @@
-BitBrawl is divided into two stages: qualification matches and elimination matches. The qualification matches will last from May 18 to some time in August, and the elimination matches will be in August. The structure of the elimination rounds will be released soon, but for now, your goal is to get as high on the leaderboard as possible.
+BitBrawl is divided into two stages: qualification matches and elimination matches. The qualification matches will last from May 18 to some time in August, and the elimination matches will be in September. For now, your goal is to get as high on the leaderboard as possible.
 
 # Matches
 
