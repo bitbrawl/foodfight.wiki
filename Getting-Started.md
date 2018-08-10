@@ -14,7 +14,7 @@ With Eclipse open, select **File > Import...**. Then, under the **Maven** dropdo
 
 ![Import a Maven project](http://www.bitbrawl.org/images/tutorial/import.png)
 
-In the **SCM URL** dropdown, select git. In the text box to the right, paste the git URL you copied earlier. If git does not appear as an option in the dropdown, click the **m2e Marketplace** link and install the **m2e-egit** plugin. Once git is selected and the URL is entered, hit the **Next** button.
+In the **SCM URL** dropdown, select git. In the text box to the right, paste the git URL you copied earlier. If git does not appear as an option in the dropdown, click the **m2e Marketplace** link and install the **m2e-egit** plugin. If the plugin fails to install see [this stackoverflow answer](https://stackoverflow.com/a/12021728/8386860), and replace the URL it says to use with <https://repository.takari.io/content/sites/m2e.extras/m2eclipse-egit/0.15.1/N/LATEST/>. You should be able to select git once you restart the workspace. Once git is selected and the URL is entered, hit the **Next** button.
 
 ![Paste the git repository you copied earlier](http://www.bitbrawl.org/images/tutorial/maven-git.png)
 
