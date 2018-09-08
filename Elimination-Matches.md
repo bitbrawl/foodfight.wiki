@@ -1,6 +1,6 @@
 The elimination matches for BitBrawl will begin on September 8, 2018.
 
-On September 7 (starting at about 8am), no matches will be played. This creates a 24-hour period in which competitors can make final submissions that their opponents will not be able to see until the elimination matches.
+On September 7 (starting at about 8am CDT), no matches will be played. This creates a 24-hour period in which competitors can make final submissions that their opponents will not be able to see until the elimination matches.
 
 On September 8, the elimination matches will begin. To explain the way that the tournament structure works, we'll consider an example with 20 competitors, named "seed-1" through "seed-20." A player's seed number is determined by their ranking in the "open division, no type" leaderboard.
 
@@ -16,4 +16,4 @@ The pattern from this section will continue up the chain. Competitors seed-n and
 
 ***
 
-The two repositories for the first set of nine matches will be pulled at 8am on September 8. The results of the matches will be released at 9am. The two repositories for the next set of nine matches will be pulled at 9am, and the results will be released at 10am. The repository for the third player (loser-19 in the above example) will not be pulled. The two repositories for the next set of nine matches will be pulled at 10am, and the results will be released at 11am. This process will continue until there is a winner.
+The two repositories for the first set of nine matches will be pulled at 8am CDT on September 8. The results of the matches will be released at 9am. The two repositories for the next set of nine matches will be pulled at 9am, and the results will be released at 10am. The repository for the third player (loser-19 in the above example) will not be pulled. The two repositories for the next set of nine matches will be pulled at 10am, and the results will be released at 11am. This process will continue until there is a winner.
